@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by navigating to Settings > Security > Reset Password. An email with a reset link will be sent to the registered address. The link expires in 15 minutes."
+  },
+  {
+    "title": "VPN Setup",
+    "content": "To access the corporate network remotely, download the GlobalProtect VPN client from the IT portal. Log in using your Single Sign-On (SSO) credentials and authenticate via the Duo Mobile app."
+  },
+  {
+    "title": "Requesting Hardware",
+    "content": "New hardware requests, including monitors, laptops, and peripherals, must be submitted through the Jira IT Service Desk. Manager approval is required for any request exceeding $200."
+  },
+  {
+    "title": "Software Installation",
+    "content": "Standard software can be installed via the Self-Service Portal app on your Mac or the Software Center on Windows. Administrator privileges are not required for apps in these catalogs."
+  },
+  {
+    "title": "Wi-Fi Access",
+    "content": "Employees should connect to the 'Corp-Secure' Wi-Fi network using their standard corporate username and password. Guests should be directed to the 'Corp-Guest' network, which requires daily registration."
+  }
+]
